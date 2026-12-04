@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
+
 html {
     background-color: rgb(7, 7, 9);
     color: white;
@@ -8,10 +10,8 @@ body {
     margin: 10px auto;
     width: min(600px, 50%);
     padding: 5px 20px ;
-    font-family: Consolas;
+    font-family: "DM Mono", monospace;
     font-weight: lighter;
-
-    --default-line-spacing: inherit;
 }
 
 @media (max-width: 900px) {
